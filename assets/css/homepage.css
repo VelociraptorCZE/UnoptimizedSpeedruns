@@ -1,4 +1,11 @@
+html, body {
+    scroll-snap-type: y mandatory;
+    scroll-behavior: smooth;
+}
+
 .homepage-container {
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
     height: calc(100vh + .75rem);
     display: flex;
     align-items: center;
